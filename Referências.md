@@ -1,0 +1,1 @@
+https://towardsdatascience.com/web-scraping-basics-82f8b5acd45c
